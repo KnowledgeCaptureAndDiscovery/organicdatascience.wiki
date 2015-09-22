@@ -1,1 +1,1 @@
-Welcome to the organicdatascience wiki!
+The project website can be found at: http://www.organicdatascience.org
